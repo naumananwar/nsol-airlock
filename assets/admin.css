@@ -1,0 +1,62 @@
+.airlock .airlock-muted { color: #646970; font-size: 12px; }
+.airlock .airlock-table { margin-top: 12px; }
+.airlock .airlock-empty { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 32px; text-align: center; margin-top: 16px; }
+.airlock .airlock-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 8px 20px 16px; margin: 16px 0; max-width: 980px; }
+.airlock .airlock-cred { border-left: 4px solid #2271b1; }
+.airlock .airlock-warn { color: #b32d2e; font-weight: 600; }
+
+.airlock-kill { margin: 8px 0 12px; }
+.airlock-kill.is-on { background: #fcf0f1; border: 1px solid #d63638; border-radius: 4px; padding: 8px 12px; font-weight: 600; color: #8a2424; }
+.airlock .button.airlock-danger { color: #b32d2e; border-color: #b32d2e; }
+.airlock .button.airlock-danger:hover { background: #fcf0f1; }
+
+.airlock-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #f0f0f1; color: #3c434a; white-space: nowrap; }
+.airlock-badge--submitted, .airlock-badge--item-pending { background: #fcf9e8; color: #8a6d00; }
+.airlock-badge--applied, .airlock-badge--active, .airlock-badge--item-applied, .airlock-badge--item-approved { background: #edfaef; color: #00691d; }
+.airlock-badge--partially_applied { background: #e7f2fa; color: #135e96; }
+.airlock-badge--rejected, .airlock-badge--revoked, .airlock-badge--item-rejected, .airlock-badge--item-failed, .airlock-badge--item-conflict { background: #fcf0f1; color: #8a2424; }
+.airlock-badge--paused, .airlock-badge--rolled_back, .airlock-badge--item-reverted { background: #f0f0f1; color: #50575e; }
+
+.airlock-risk { font-weight: 600; font-size: 12px; }
+.airlock-risk--low { color: #00691d; }
+.airlock-risk--medium { color: #996800; }
+.airlock-risk--high { color: #b32d2e; }
+
+.airlock-summary { display: flex; flex-wrap: wrap; gap: 8px 28px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 12px 16px; }
+.airlock-agent-summary { background: #fff; border-left: 4px solid #72aee6; padding: 8px 16px; margin: 12px 0; }
+.airlock-previews { margin: 12px 0; }
+
+.airlock-item { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; margin: 14px 0; padding: 12px 16px; }
+.airlock-item--applied { border-left: 4px solid #00a32a; }
+.airlock-item--rejected, .airlock-item--reverted { opacity: .7; }
+.airlock-item--conflict, .airlock-item--failed { border-left: 4px solid #d63638; }
+.airlock-item__head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.airlock-item__actions { margin-left: auto; display: flex; gap: 12px; flex-wrap: wrap; }
+.airlock-item__actions label { white-space: nowrap; }
+.airlock-reason { margin: 6px 0; color: #3c434a; }
+.airlock-error { color: #b32d2e; font-weight: 600; }
+.airlock-diff { max-height: 520px; overflow: auto; }
+.airlock-diff table.diff { width: 100%; table-layout: fixed; }
+.airlock-diff table.diff td { word-wrap: break-word; vertical-align: top; }
+.airlock-create th { text-align: left; padding-right: 16px; }
+.airlock-render { border: 1px dashed #c3c4c7; padding: 8px 16px; max-height: 420px; overflow: auto; }
+
+.airlock-actions { position: sticky; bottom: 0; background: #f0f0f1; padding: 12px 0; border-top: 1px solid #dcdcde; }
+.airlock-reject, .airlock-rollback { margin-top: 10px; }
+.airlock-reject textarea { display: block; width: 100%; max-width: 640px; margin: 4px 0 8px; }
+.airlock-activity li { margin: 4px 0; }
+
+.airlock-policy { border: 1px solid #dcdcde; border-radius: 4px; padding: 8px 12px; margin: 8px 0; }
+.airlock-preset { display: block; margin: 6px 0; }
+.airlock-inline { display: inline-block; margin: 0 4px 4px 0; }
+.airlock-agent-actions details { margin-top: 6px; }
+
+@media (max-width: 782px) {
+	.airlock-item__actions { margin-left: 0; width: 100%; }
+	.airlock-item__actions label { padding: 6px 0; }
+	.airlock-actions .button { margin-bottom: 6px; }
+	.airlock-diff table.diff { font-size: 12px; }
+}
+.airlock-price-change { font-weight: 600; margin: 6px 0; }
+.airlock-price-change.is-up { color: #00691d; }
+.airlock-price-change.is-down { color: #b32d2e; }
